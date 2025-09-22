@@ -1,2 +1,2 @@
 # OpenAI
-This is a little porjecto of how ChatGPT API works
+This is a little proyect of how ChatGPT API works
